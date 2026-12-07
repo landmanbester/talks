@@ -25,7 +25,6 @@ __pycache__/
 *.skill
 
 # Local agent settings (personal overrides, not shared)
-.claude/settings.local.json
 .agents/settings.local.json
 
 # Source PDFs from Canva (large binaries, not version-controlled)
@@ -67,3 +66,7 @@ _video/*/out/
 
 # uv environment (pyproject.toml); uv.lock is tracked
 .venv/
+
+# Per-developer agent setup. The shared guide is AGENTS.md (+ .agents/).
+CLAUDE.md
+.claude/
