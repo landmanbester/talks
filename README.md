@@ -5,7 +5,7 @@ One directory per talk, a shared dark theme, and a root-level Quarto **website
 project** that builds everything into a single browsable site.
 
 Agent conventions (porting workflow, theme classes, Mermaid/Manim rules) live in
-[AGENTS.md](AGENTS.md) — `CLAUDE.md` and `GEMINI.md` are symlinks to it.
+[AGENTS.md](AGENTS.md) — tool-specific files such as `CLAUDE.md` are local, untracked shims that import it.
 
 ## Layout
 
