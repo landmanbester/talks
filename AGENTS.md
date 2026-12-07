@@ -1,6 +1,6 @@
 # Talks — Agent Context
 
-> Entry point for AI coding agents. `CLAUDE.md` and `GEMINI.md` are symlinks to this file.
+> Entry point for AI coding agents. Tool-specific files such as `CLAUDE.md` are local, untracked shims that import this file.
 > It holds the always-on rules and routes to the wiki in `_wiki/`, which holds everything else.
 > `README.md` is the human-facing guide.
 
@@ -63,8 +63,8 @@ Open `_wiki/index.md` for the map; open only the pages a task needs.
 
 ## Skills
 
-Task-specific procedures live in `.agents/skills/<name>/SKILL.md`. Claude Code discovers them
-automatically via the `.claude/skills` symlink; **other agents must read the `SKILL.md` themselves**
+Task-specific procedures live in `.agents/skills/<name>/SKILL.md`. Codex discovers them
+natively and Claude Code through a local, untracked `.claude/skills` symlink; **other agents must read the `SKILL.md` themselves**
 before starting the matching task — the file is the instruction set, not background reading.
 
 | Task | Read |

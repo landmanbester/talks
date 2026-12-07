@@ -10,7 +10,7 @@ timestamp: 2026-10-25
 
 ```
 talks/
-├── AGENTS.md                # Agent entry point (CLAUDE.md / GEMINI.md symlink here)
+├── AGENTS.md                # Agent entry point (local CLAUDE.md shims import it)
 ├── _quarto.yml              # Website project: renders */*/index.qmd into _site/
 ├── index.qmd                # Listing page: one table per class
 ├── pyproject.toml, uv.lock  # Python env for the repo's tooling (`uv sync`)
@@ -21,7 +21,7 @@ talks/
 │   └── title-slide.html     # Title-slide partial: event line + logo strip
 ├── assets/logos/            # Shared logos + meerkat-milkyway.jpg title background
 ├── lectures/ , contributions/
-│   ├── AGENTS.md            # Class rules (CLAUDE.md / GEMINI.md symlink here)
+│   ├── AGENTS.md            # Class rules (local CLAUDE.md shims import it)
 │   ├── _metadata.yml        # Front matter shared by every deck in the class
 │   └── <talk-slug>/
 │       ├── index.qmd        # The presentation (always index.qmd)
@@ -46,7 +46,7 @@ talks/
 ├── _wiki/                   # Agent knowledge base (this wiki)
 ├── .github/workflows/publish.yml  # Push to main → render → GitHub Pages
 ├── docs/superpowers/        # Design specs and plans for past repo-wide changes
-└── .agents/skills/          # Agent skills (.claude/skills symlinks here)
+└── .agents/skills/          # Agent skills (Codex reads natively; Claude Code via a local .claude/skills symlink)
 ```
 
 The leading underscore on `_animations/` and `_video/` keeps Quarto's site render out of them.

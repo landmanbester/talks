@@ -1,6 +1,6 @@
 # Lectures — Agent Context
 
-> Rules for teaching decks. `CLAUDE.md` and `GEMINI.md` are symlinks to this file.
+> Rules for teaching decks. Tool-specific files such as `CLAUDE.md` are local, untracked shims that import this file.
 > The repository-wide rules in `../AGENTS.md` and the wiki it routes to (`../_wiki/`) still apply — this file
 > covers only what is specific to lectures.
 
